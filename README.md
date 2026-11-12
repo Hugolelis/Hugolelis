@@ -34,8 +34,6 @@ Building reliable, maintainable and well-structured software.
 
 * **Software Developer Intern, Metta Innovations** (Jul 2025 to present)
   Computer vision and AI internship, building backend services in C++ and Python. Qt/QML applications, MySQL and PostgreSQL, Docker and unit testing in a SCRUMBAN team.
-* **Software Developer, Freelance** (Sep 2024 to present)
-  Backend development for web applications: API design, systems integration and the full software lifecycle, from planning to deploy.
 
 ---
 
