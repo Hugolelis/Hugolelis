@@ -1,10 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" alt="Software developer, Hugo Lelis. I build to understand, I understand to build." width="100%">
-</picture>
+<sub>SOFTWARE DEVELOPER · HUGO LELIS</sub>
+
+<h2>I build to understand,<br />I understand to build.</h2>
 
 <br />
 
