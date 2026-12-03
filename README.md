@@ -1,72 +1,71 @@
-# Hello, I'm Hugo
-
 <div align="center">
 
-### Software Developer
-
-**Information Systems @ UniFOA**
-
-Building reliable, maintainable and well-structured software.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-dark.svg" alt="Software developer, Hugo Lelis. I build to understand, I understand to build." width="100%">
+</picture>
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMyIgZmlsbD0id2hpdGUiLz48cmVjdCB4PSIzIiB5PSI5IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIgZmlsbD0id2hpdGUiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTEwIDloNHYxLjhjLjctMS4yIDItMiAzLjctMiAzLjIgMCA0LjMgMi4xIDQuMyA1LjFWMjFoLTR2LTUuNmMwLTEuNS0uNC0yLjUtMS45LTIuNXMtMi4xIDEtMi4xIDIuNVYyMWgtNHoiLz48L3N2Zz4K)](https://www.linkedin.com/in/hugo-de-lelis-120922356/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:hugodelelis05@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2f7f79?style=for-the-badge\&logo=vercel\&logoColor=white)](https://hugolelis-dev.vercel.app/)
-[![Resume](https://img.shields.io/badge/Resume-806b97?style=for-the-badge\&logo=readthedocs\&logoColor=white)](https://raw.githubusercontent.com/Hugolelis/Hugolelis/main/Hugolelis_cv.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161616?style=for-the-badge&logo=vercel&logoColor=white)](https://hugolelis-dev.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge)](https://www.linkedin.com/in/hugo-de-lelis-120922356/)
+[![Email](https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hugodelelis05@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-161616?style=for-the-badge&logo=readthedocs&logoColor=white)](https://raw.githubusercontent.com/Hugolelis/Hugolelis/main/Hugolelis_cv.pdf)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-* 🎓 Information Systems student at **UniFOA**
-* 💻 Software Developer focused on **backend development and software engineering**
-* ⚙️ Working with **Python, C++ and TypeScript/Node.js**
-* 🧪 Interested in **testing, maintainability and software quality**
-* 🧠 Exploring **Artificial Intelligence and Computer Vision**
-* 📚 Studying **algorithms, data structures and software architecture**
+Information Systems student at **UniFOA** and software developer focused on **backend, architecture and AI**. I design software, model relational databases and own the full lifecycle of applications, from planning to deploy.
+
+- Working with **Python, C++ and TypeScript/Node.js**
+- Interested in **testing, maintainability and software quality**
+- Exploring **artificial intelligence and computer vision**
+- Studying **algorithms, data structures and software architecture**
 
 ---
 
 ## Experience
 
-* **Software Developer Intern, Metta Innovations** (Jul 2025 to present)
-  Computer vision and AI internship, building backend services in C++ and Python. Qt/QML applications, MySQL and PostgreSQL, Docker and unit testing in a SCRUMBAN team.
+**Software Developer Intern · Metta Innovations** <sub>Jul 2025 – Present</sub>
+
+Computer vision and AI internship, building backend services in C++ and Python. Qt/QML applications, MySQL and PostgreSQL, Docker and unit testing in a Scrumban team.
 
 ---
 
 ## Tech Stack
 
-### Languages
+**Languages**
 
-![Python](https://img.shields.io/badge/Python-52719d?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-52719d?style=for-the-badge&logo=c%2b%2b&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-52719d?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-52719d?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-161616?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-161616?style=for-the-badge&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-161616?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-161616?style=for-the-badge&logo=javascript&logoColor=white)
 
-### Databases
+**Databases**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-a16207?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-a16207?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161616?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-161616?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Computer Vision
+**Computer Vision**
 
-![OpenCV](https://img.shields.io/badge/OpenCV-be3c7a?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/Ultralytics_YOLO-be3c7a?style=for-the-badge&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-be3c7a?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-161616?style=for-the-badge&logo=opencv&logoColor=white)
+![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics_YOLO-161616?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-161616?style=for-the-badge&logo=pytorch&logoColor=white)
 
-### Tools & Infrastructure
+**Tools & Infrastructure**
 
-![Docker](https://img.shields.io/badge/Docker-407a50?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-407a50?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-407a50?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-407a50?style=for-the-badge&logo=linux&logoColor=white)
-![NGINX](https://img.shields.io/badge/NGINX-407a50?style=for-the-badge&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-161616?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-161616?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-161616?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-161616?style=for-the-badge&logo=linux&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-161616?style=for-the-badge&logo=nginx&logoColor=white)
 
-### Development Practices
+**Practices**
 
-![Testing](https://img.shields.io/badge/Unit_Testing-806b97?style=for-the-badge&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-806b97?style=for-the-badge&logoColor=white)
-![Kanban](https://img.shields.io/badge/Kanban-806b97?style=for-the-badge&logoColor=white)
+![Unit Testing](https://img.shields.io/badge/Unit_Testing-161616?style=for-the-badge)
+![Scrum](https://img.shields.io/badge/Scrum-161616?style=for-the-badge)
+![Kanban](https://img.shields.io/badge/Kanban-161616?style=for-the-badge)
