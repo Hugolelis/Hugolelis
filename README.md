@@ -1,8 +1,6 @@
 <div align="center">
 
-<sub>SOFTWARE DEVELOPER · HUGO LELIS</sub>
-
-<h2>I build to understand,<br />I understand to build.</h2>
+<img src="assets/logo.svg" alt="Hugo Lelis logo" width="96" height="96" />
 
 <br />
 
