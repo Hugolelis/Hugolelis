@@ -28,15 +28,18 @@ Information Systems student at **UniFOA** and software developer focused on **ba
 
 ## Experience
 
-**Software Developer Intern · Metta Innovations** <sub>Jul 2025 – Present</sub>
+**Software Developer Intern · Metta Innovations**
+
+![Jul 2025 – Present](https://img.shields.io/badge/Jul_2025-Present-2ea043?style=for-the-badge&labelColor=161616)
 
 *Computer vision and artificial intelligence company*
 
 - Developed and maintained applications in **C++** and **Python**, integrated with two databases: **MySQL** and **PostgreSQL**
 - Built interfaces with **Qt/QML** and containerized services with **Docker**, standardizing environments
+- Worked with **database dumps** and **Nginx**
 - Wrote **unit tests** and worked in a **Scrumban** team (Scrum and Kanban), contributing to code quality
 
-`C++` · `Python` · `Qt/QML` · `MySQL` · `PostgreSQL` · `Docker` · `Scrumban`
+`C++` · `Python` · `Qt/QML` · `MySQL` · `PostgreSQL` · `Docker` · `Nginx` · `Scrumban`
 
 ---
 
