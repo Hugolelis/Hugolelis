@@ -30,7 +30,7 @@ Information Systems student at **UniFOA** and software developer focused on **ba
 
 **Software Developer Intern · Metta Innovations**
 
-![Jul 2025 – Present](https://img.shields.io/badge/Jul_2025-Present-2ea043?style=for-the-badge&labelColor=161616)
+![Jul 2025 – Present](https://img.shields.io/badge/Jul_2025-Present-161616?style=for-the-badgeJul_2025-Present-2ea043?style=for-the-badge&labelColor=161616labelColor=161616)
 
 *Computer vision and artificial intelligence company*
 
