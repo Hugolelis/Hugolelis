@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="Hugo Lelis logo" width="96" height="96" />
+<img src="assets/logo.svg" alt="Hugo Lelis logo" width="66" height="66" />
 
 <sub>SOFTWARE DEVELOPER · HUGO LELIS</sub>
 
