@@ -2,7 +2,7 @@
 
 <img src="assets/logo.svg" alt="Hugo Lelis logo" width="66" height="66" />
 
-<sub>SOFTWARE DEVELOPER · HUGO LELIS</sub>
+<h4>SOFTWARE DEVELOPER · HUGO LELIS</h4>
 
 <br />
 
