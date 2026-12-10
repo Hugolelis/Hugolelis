@@ -30,7 +30,13 @@ Information Systems student at **UniFOA** and software developer focused on **ba
 
 **Software Developer Intern · Metta Innovations** <sub>Jul 2025 – Present</sub>
 
-Computer vision and AI internship, building backend services in C++ and Python. Qt/QML applications, MySQL and PostgreSQL, Docker and unit testing in a Scrumban team.
+*Computer vision and artificial intelligence company*
+
+- Developed and maintained applications in **C++** and **Python**, integrated with two databases: **MySQL** and **PostgreSQL**
+- Built interfaces with **Qt/QML** and containerized services with **Docker**, standardizing environments
+- Wrote **unit tests** and worked in a **Scrumban** team (Scrum and Kanban), contributing to code quality
+
+`C++` · `Python` · `Qt/QML` · `MySQL` · `PostgreSQL` · `Docker` · `Scrumban`
 
 ---
 
