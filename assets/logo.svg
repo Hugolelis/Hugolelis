@@ -1,9 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Hugo Lelis">
-  <title>Hugo Lelis</title>
-  <rect width="96" height="96" rx="21" fill="#111111"/>
-  <rect x="1" y="1" width="94" height="94" rx="20" fill="none" stroke="#3a3a3a" stroke-width="2"/>
-  <rect x="15" y="18" width="15" height="54" rx="3" fill="#ababab"/>
-  <rect x="60" y="18" width="15" height="54" rx="3" fill="#ababab"/>
-  <rect x="15" y="36" width="60" height="18" rx="3" fill="#f2f2f2"/>
-  <circle cx="78" cy="75" r="5" fill="#f2f2f2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="7" fill="#111111"/>
+  <g fill="#f2f2f2" transform="translate(-0.25 -0.25)">
+    <rect x="6" y="7" width="5" height="18" rx="1" opacity="0.3"/>
+    <rect x="21" y="7" width="5" height="18" rx="1" opacity="0.3"/>
+    <rect x="6" y="13" width="20" height="6" rx="1"/>
+    <rect x="6" y="7" width="5" height="6" rx="1" opacity="0.55"/>
+    <rect x="6" y="19" width="5" height="6" rx="1" opacity="0.55"/>
+    <rect x="21" y="7" width="5" height="6" rx="1" opacity="0.55"/>
+    <rect x="21" y="19" width="5" height="6" rx="1" opacity="0.55"/>
+    <circle cx="27" cy="26" r="1.5"/>
+  </g>
 </svg>
