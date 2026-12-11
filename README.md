@@ -4,7 +4,7 @@
 
 <h4>SOFTWARE DEVELOPER · HUGO LELIS</h4>
 
-<sub>Backend &amp; Computer Vision · Volta Redonda, Brazil</sub>
+<sub>Backend &amp; Computer Vision</sub>
 
 <br />
 
