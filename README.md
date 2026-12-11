@@ -28,9 +28,10 @@ Information Systems student at **UniFOA** and software developer focused on **ba
 
 ## Experience
 
-**Software Developer Intern · Metta Innovations**
+<details>
+<summary><b>Software Developer Intern · Metta Innovations</b>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Jul_2025-Present-161616?style=for-the-badge&labelColor=161616" alt="Jul 2025 – Present" align="absmiddle" /></summary>
 
-![Jul 2025 – Present](https://img.shields.io/badge/Jul_2025-Present-161616?style=for-the-badge&labelColor=161616)
+<br>
 
 *Computer vision and artificial intelligence company*
 
@@ -40,6 +41,8 @@ Information Systems student at **UniFOA** and software developer focused on **ba
 - Wrote **unit tests** and worked in a **Scrumban** team (Scrum and Kanban), contributing to code quality
 
 `C++` · `Python` · `Qt/QML` · `MySQL` · `PostgreSQL` · `Docker` · `Nginx` · `Scrumban`
+
+</details>
 
 ---
 
