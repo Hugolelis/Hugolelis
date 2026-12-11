@@ -42,49 +42,6 @@ Information Systems student at **UniFOA** and software developer focused on **ba
 
 </details>
 
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Hugolelis/nexo-app">nexo-app</a></b><br />
-      Social platform for rating and tracking games. REST API with an IGDB catalog cache, JWT auth and an Expo mobile app, covered by tests and CI.<br /><br />
-      <code>TypeScript</code> <code>Fastify</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Expo</code> <code>Docker</code>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Hugolelis/feito-api">feito-api</a></b><br />
-      To-do list REST API with email-confirmed accounts, Google sign-in, custom lists and a calendar endpoint.<br /><br />
-      <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Hugolelis/generator-api">generator-api</a></b><br />
-      REST API that generates CPFs, UUIDs, passwords, dates and short URLs.<br /><br />
-      <code>TypeScript</code> <code>Fastify</code> <code>Prisma</code>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Hugolelis/person_detector-ai">person_detector-ai</a></b><br />
-      Computer vision pipeline that counts people in a red zone, turns noisy detections into violation events and saves clips.<br /><br />
-      <code>Python</code> <code>YOLO</code> <code>Depth estimation</code> <code>Docker</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Hugolelis/qrcode-lib">qrcode-lib</a></b><br />
-      QR Code generator written from scratch in C++17, following ISO/IEC 18004 with no external QR or image libraries.<br /><br />
-      <code>C++17</code> <code>ISO/IEC 18004</code>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Hugolelis/lexio-cli">lexio-cli</a></b><br />
-      Command-line tool for lexicometric analysis of .txt, .pdf and .docx files: word frequency, vocabulary richness and readability.<br /><br />
-      <code>Python</code> <code>Typer</code> <code>PyMuPDF</code> <code>Rich</code>
-    </td>
-  </tr>
-</table>
-
-<sub>More on [github.com/Hugolelis](https://github.com/Hugolelis?tab=repositories) →</sub>
-
 ## Education
 
 <details open>
