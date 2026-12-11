@@ -62,62 +62,47 @@ Information Systems student at **UniFOA** and software developer focused on **ba
 
 ## Tech Stack
 
-<table>
-  <tr>
-    <td width="150"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-161616?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/C%2B%2B-161616?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-      <img src="https://img.shields.io/badge/TypeScript-161616?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-161616?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-    </td>
-  </tr>
-  <tr>
-    <td width="150"><b>Backend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-161616?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Fastify-161616?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" />
-      <img src="https://img.shields.io/badge/FastAPI-161616?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Prisma-161616?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-      <img src="https://img.shields.io/badge/REST_APIs-161616?style=for-the-badge" alt="REST APIs" />
-      <img src="https://img.shields.io/badge/Swagger-161616?style=for-the-badge&logo=swagger&logoColor=white" alt="Swagger" />
-    </td>
-  </tr>
-  <tr>
-    <td width="150"><b>Databases</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-161616?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MySQL-161616?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-    </td>
-  </tr>
-  <tr>
-    <td width="150"><b>Computer Vision</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/OpenCV-161616?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-      <img src="https://img.shields.io/badge/Ultralytics_YOLO-161616?style=for-the-badge" alt="Ultralytics YOLO" />
-      <img src="https://img.shields.io/badge/PyTorch-161616?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-    </td>
-  </tr>
-  <tr>
-    <td width="150"><b>Tools &amp; Infra</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-161616?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Git-161616?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-161616?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-161616?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/Linux-161616?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-      <img src="https://img.shields.io/badge/NGINX-161616?style=for-the-badge&logo=nginx&logoColor=white" alt="NGINX" />
-      <img src="https://img.shields.io/badge/Qt-161616?style=for-the-badge&logo=qt&logoColor=white" alt="Qt" />
-    </td>
-  </tr>
-  <tr>
-    <td width="150"><b>Practices</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Unit_Testing-161616?style=for-the-badge" alt="Unit Testing" />
-      <img src="https://img.shields.io/badge/Vitest-161616?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
-      <img src="https://img.shields.io/badge/Continuous_Integration-161616?style=for-the-badge" alt="Continuous Integration" />
-      <img src="https://img.shields.io/badge/Conventional_Commits-161616?style=for-the-badge" alt="Conventional Commits" />
-      <img src="https://img.shields.io/badge/Scrumban-161616?style=for-the-badge" alt="Scrumban" />
-    </td>
-  </tr>
-</table>
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-161616?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-161616?style=for-the-badge&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-161616?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-161616?style=for-the-badge&logo=javascript&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-161616?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-161616?style=for-the-badge&logo=fastify&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-161616?style=for-the-badge&logo=fastapi&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-161616?style=for-the-badge&logo=prisma&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-161616?style=for-the-badge)
+![Swagger](https://img.shields.io/badge/Swagger-161616?style=for-the-badge&logo=swagger&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161616?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-161616?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Computer Vision**
+
+![OpenCV](https://img.shields.io/badge/OpenCV-161616?style=for-the-badge&logo=opencv&logoColor=white)
+![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics_YOLO-161616?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-161616?style=for-the-badge&logo=pytorch&logoColor=white)
+
+**Tools & Infrastructure**
+
+![Docker](https://img.shields.io/badge/Docker-161616?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-161616?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-161616?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161616?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-161616?style=for-the-badge&logo=linux&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-161616?style=for-the-badge&logo=nginx&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-161616?style=for-the-badge&logo=qt&logoColor=white)
+
+**Practices**
+
+![Unit Testing](https://img.shields.io/badge/Unit_Testing-161616?style=for-the-badge)
+![Vitest](https://img.shields.io/badge/Vitest-161616?style=for-the-badge&logo=vitest&logoColor=white)
+![Continuous Integration](https://img.shields.io/badge/Continuous_Integration-161616?style=for-the-badge)
+![Conventional Commits](https://img.shields.io/badge/Conventional_Commits-161616?style=for-the-badge)
+![Scrumban](https://img.shields.io/badge/Scrumban-161616?style=for-the-badge)
