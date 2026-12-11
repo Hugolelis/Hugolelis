@@ -1,7 +1,4 @@
 <div align="center">
-
-<img src="assets/logo.svg" alt="Hugo Lelis logo" width="66" height="66" />
-
 <h4>SOFTWARE DEVELOPER · HUGO LELIS</h4>
 
 <sub>Backend &amp; Computer Vision</sub>
