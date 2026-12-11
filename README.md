@@ -21,24 +21,6 @@ Information Systems student at **UniFOA** and software developer focused on **ba
 - Exploring **artificial intelligence and computer vision**
 - Studying **algorithms, data structures and software architecture**
 
-## Experience
-
-<details open>
-<summary><b>Backend Development Intern · Metta Innovations</b>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Jul_2025-Present-161616?style=for-the-badge&labelColor=161616" alt="Jul 2025 – Present" align="absmiddle" /></summary>
-
-<br>
-
-*Computer vision and artificial intelligence company*
-
-- Developed and maintained applications in **C++** and **Python**, integrated with two databases: **MySQL** and **PostgreSQL**
-- Built interfaces with **Qt/QML** and containerized services with **Docker**, standardizing environments
-- Worked with **database dumps** and **Nginx**
-- Wrote **unit tests** and worked in a **Scrumban** team (Scrum and Kanban), contributing to code quality
-
-<code>C++</code> <code>Python</code> <code>Qt/QML</code> <code>MySQL</code> <code>PostgreSQL</code> <code>Docker</code> <code>Nginx</code> <code>Scrumban</code>
-
-</details>
-
 ## Education
 
 <details open>
