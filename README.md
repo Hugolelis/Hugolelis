@@ -32,7 +32,7 @@ Hands-on work where **backend engineering** meets **computer vision**: applicati
 [<img align="left" height="94" width="94" alt="Metta Innovations logo" src="https://github.com/mettainnovations.png"/>](https://mettasafe.com.br/)
 
 **Backend Development Intern** \
-[**Metta Innovations**](https://mettasafe.com.br/) • Internship • Jul 2025 – Present \
+**Metta Innovations** • Internship • Jul 2025 – Present \
 Languages & Technologies: `C++`, `Python`, `Qt/QML`, `MySQL`, `PostgreSQL`, `Docker`, `Nginx` \
 Description: Developing C++ and Python apps with Qt/QML interfaces and Dockerized services
 
