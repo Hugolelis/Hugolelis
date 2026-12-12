@@ -34,7 +34,7 @@ Hands-on work where **backend engineering** meets **computer vision**: applicati
 **Backend Development Intern** \
 [**Metta Innovations**](https://mettasafe.com.br/) • Internship • Jul 2025 – Present \
 Languages & Technologies: `C++`, `Python`, `Qt/QML`, `MySQL`, `PostgreSQL`, `Docker`, `Nginx` \
-Highlights: containerized services with standardized environments, Qt/QML interfaces, unit-tested code in a Scrumban team
+Highlights: Dockerized services, Qt/QML interfaces, unit tests in a Scrumban team
 
 <br/>
 
