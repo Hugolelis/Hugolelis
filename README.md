@@ -25,6 +25,19 @@ class HugoLelis extends Developer {
 }
 ```
 
+## Experience
+
+Hands-on work where **backend engineering** meets **computer vision**: applications, relational databases and containerized deployments.
+
+**Backend Development Intern** \
+**Metta Innovations** • Internship • Jul 2025 – Present \
+Languages & Technologies: `C++`, `Python`, `Qt/QML`, `MySQL`, `PostgreSQL`, `Docker`, `Nginx` \
+Highlights: containerized services with standardized environments, Qt/QML interfaces, unit-tested code in a Scrumban team
+
+<br/>
+
+For a more detailed account of my experience, education and certifications, find me on [LinkedIn](https://www.linkedin.com/in/hugo-de-lelis-120922356/).
+
 ## Tech Stack
 
 **Languages**<br>
