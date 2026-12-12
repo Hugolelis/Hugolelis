@@ -33,15 +33,6 @@ Information Systems student at **UniFOA** and software developer focused on **ba
 
 </details>
 
-**Certifications**
-
-- Object-Oriented Data Structures in C++ · *University of Illinois (Coursera)* · 2026
-- Introduction to Software Engineering · *IBM (Coursera)* · 2026
-- Python for Data Science, AI & Development · *IBM (Coursera)* · 2026
-- SQL: A Practical Introduction for Querying Databases · *IBM (Coursera)* · 2026
-- Introduction to Git and GitHub · *Google (Coursera)* · 2026
-- Docker do Zero ao Avançado · *Udemy* · 2025
-
 ## Tech Stack
 
 **Languages**
