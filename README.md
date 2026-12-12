@@ -29,8 +29,10 @@ class HugoLelis extends Developer {
 
 Hands-on work where **backend engineering** meets **computer vision**: applications, relational databases and containerized deployments.
 
+[<img align="left" height="94" width="94" alt="Metta Innovations logo" src="https://github.com/mettainnovations.png"/>](https://mettasafe.com.br/)
+
 **Backend Development Intern** \
-**Metta Innovations** • Internship • Jul 2025 – Present \
+[**Metta Innovations**](https://mettasafe.com.br/) • Internship • Jul 2025 – Present \
 Languages & Technologies: `C++`, `Python`, `Qt/QML`, `MySQL`, `PostgreSQL`, `Docker`, `Nginx` \
 Highlights: containerized services with standardized environments, Qt/QML interfaces, unit-tested code in a Scrumban team
 
