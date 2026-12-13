@@ -5,10 +5,10 @@
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-161616?style=flat-square&logo=vercel&logoColor=white)](https://hugolelis-dev.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161616?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMyIgZmlsbD0id2hpdGUiLz48cmVjdCB4PSIzIiB5PSI5IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIgZmlsbD0id2hpdGUiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTEwIDloNHYxLjhjLjctMS4yIDItMiAzLjctMiAzLjIgMCA0LjMgMi4xIDQuMyA1LjFWMjFoLTR2LTUuNmMwLTEuNS0uNC0yLjUtMS45LTIuNXMtMi4xIDEtMi4xIDIuNVYyMWgtNHoiLz48L3N2Zz4K)](https://www.linkedin.com/in/hugo-de-lelis-120922356/)
-[![Email](https://img.shields.io/badge/Email-161616?style=flat-square&logo=gmail&logoColor=white)](mailto:hugodelelis05@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-161616?style=flat-square&logo=readthedocs&logoColor=white)](https://raw.githubusercontent.com/Hugolelis/Hugolelis/main/Hugolelis_cv.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161616?style=flat-square&logo=vercel&logoColor=fb923c)](https://hugolelis-dev.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161616?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMyIgZmlsbD0iI2ZiOTIzYyIvPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIiBmaWxsPSIjZmI5MjNjIi8%2BPHBhdGggZmlsbD0iI2ZiOTIzYyIgZD0iTTEwIDloNHYxLjhjLjctMS4yIDItMiAzLjctMiAzLjIgMCA0LjMgMi4xIDQuMyA1LjFWMjFoLTR2LTUuNmMwLTEuNS0uNC0yLjUtMS45LTIuNXMtMi4xIDEtMi4xIDIuNVYyMWgtNHoiLz48L3N2Zz4K)](https://www.linkedin.com/in/hugo-de-lelis-120922356/)
+[![Email](https://img.shields.io/badge/Email-161616?style=flat-square&logo=gmail&logoColor=fb923c)](mailto:hugodelelis05@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-161616?style=flat-square&logo=readthedocs&logoColor=fb923c)](https://raw.githubusercontent.com/Hugolelis/Hugolelis/main/Hugolelis_cv.pdf)
 
 </div>
 
@@ -43,13 +43,13 @@ For a more detailed account of my experience, education and certifications, find
 ## Tech Stack
 
 **Languages**<br>
-![Python](https://img.shields.io/badge/Python-161616?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-161616?style=flat-square&logo=cplusplus&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-161616?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-161616?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-161616?style=flat-square&logo=python&logoColor=fb923c) ![C++](https://img.shields.io/badge/C%2B%2B-161616?style=flat-square&logo=cplusplus&logoColor=fb923c) ![TypeScript](https://img.shields.io/badge/TypeScript-161616?style=flat-square&logo=typescript&logoColor=fb923c) ![JavaScript](https://img.shields.io/badge/JavaScript-161616?style=flat-square&logo=javascript&logoColor=fb923c)
 
 **Backend &amp; Data**<br>
-![Node.js](https://img.shields.io/badge/Node.js-161616?style=flat-square&logo=nodedotjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-161616?style=flat-square&logo=fastify&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-161616?style=flat-square&logo=fastapi&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-161616?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161616?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-161616?style=flat-square&logo=mysql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-161616?style=flat-square&logo=nodedotjs&logoColor=fb923c) ![Fastify](https://img.shields.io/badge/Fastify-161616?style=flat-square&logo=fastify&logoColor=fb923c) ![FastAPI](https://img.shields.io/badge/FastAPI-161616?style=flat-square&logo=fastapi&logoColor=fb923c) ![Prisma](https://img.shields.io/badge/Prisma-161616?style=flat-square&logo=prisma&logoColor=fb923c) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161616?style=flat-square&logo=postgresql&logoColor=fb923c) ![MySQL](https://img.shields.io/badge/MySQL-161616?style=flat-square&logo=mysql&logoColor=fb923c)
 
 **Computer Vision**<br>
-![OpenCV](https://img.shields.io/badge/OpenCV-161616?style=flat-square&logo=opencv&logoColor=white) ![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics_YOLO-161616?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-161616?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-161616?style=flat-square&logo=opencv&logoColor=fb923c) ![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics_YOLO-161616?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-161616?style=flat-square&logo=pytorch&logoColor=fb923c)
 
 **Tools**<br>
-![Docker](https://img.shields.io/badge/Docker-161616?style=flat-square&logo=docker&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-161616?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161616?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-161616?style=flat-square&logo=linux&logoColor=white) ![NGINX](https://img.shields.io/badge/NGINX-161616?style=flat-square&logo=nginx&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-161616?style=flat-square&logo=qt&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-161616?style=flat-square&logo=docker&logoColor=fb923c) ![GitHub](https://img.shields.io/badge/GitHub-161616?style=flat-square&logo=github&logoColor=fb923c) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161616?style=flat-square&logo=githubactions&logoColor=fb923c) ![Linux](https://img.shields.io/badge/Linux-161616?style=flat-square&logo=linux&logoColor=fb923c) ![NGINX](https://img.shields.io/badge/NGINX-161616?style=flat-square&logo=nginx&logoColor=fb923c) ![Qt](https://img.shields.io/badge/Qt-161616?style=flat-square&logo=qt&logoColor=fb923c)
