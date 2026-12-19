@@ -29,7 +29,7 @@ class HugoLelis extends Developer {
 
 Hands-on work where **backend engineering** meets **computer vision**: applications, relational databases and containerized deployments.
 
-[<img align="left" height="42" width="42" alt="Metta Innovations logo" src="https://github.com/mettainnovations.png?size=84"/>](https://mettasafe.com.br/)
+[<img align="left" height="63" width="63" alt="Metta Innovations logo" src="https://github.com/mettainnovations.png?size=126"/>](https://mettasafe.com.br/)
 
 **Backend Development Intern** \
 **Metta Innovations** • Internship • Jul 2025 – Present \
