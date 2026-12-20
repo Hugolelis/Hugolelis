@@ -1,13 +1,13 @@
-<div align="left">
 <h4>SOFTWARE DEVELOPER · HUGO LELIS</h4>
+
 <sub>Backend &amp; Computer Vision</sub>
-<br />
+
+<p>
 <a href="https://hugolelis-dev.vercel.app/"><img width="95" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/hugo-de-lelis-120922356/"><img width="98" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMyIgZmlsbD0iI2ZmZmZmZiIvPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIiBmaWxsPSIjZmZmZmZmIi8%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTEwIDloNHYxLjhjLjctMS4yIDItMiAzLjctMiAzLjIgMCA0LjMgMi4xIDQuMyA1LjFWMjFoLTR2LTUuNmMwLTEuNS0uNC0yLjUtMS45LTIuNXMtMi4xIDEtMi4xIDIuNVYyMWgtNHoiLz48L3N2Zz4K"/></a>
 <a href="mailto:hugodelelis05@gmail.com"><img width="77" alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white"/></a>
 <a href="https://raw.githubusercontent.com/Hugolelis/Hugolelis/main/Hugolelis_cv.pdf"><img width="95" alt="Resume" src="https://img.shields.io/badge/Resume-8CA1AF?style=flat-square&amp;logo=readthedocs&amp;logoColor=white"/></a>
-
-</div>
+</p>
 
 I design software, model relational databases and own the full lifecycle of applications, from planning to deploy.
 
