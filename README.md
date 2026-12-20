@@ -21,21 +21,6 @@ I design software, model relational databases and own the full lifecycle of appl
 - **Exploring:** Computer Vision, Algorithms, Software Architecture
 - **Values:** Testing, Maintainability, Software quality
 
-## Experience
-
-Hands-on work where **backend engineering** meets **computer vision**: applications, relational databases and containerized deployments.
-
-[<img align="left" height="63" width="63" alt="Metta Innovations logo" src="https://github.com/mettainnovations.png?size=126"/>](https://mettasafe.com.br/)
-
-**Backend Development Intern** \
-**Metta Innovations** • Internship • Jul 2025 – Present \
-Languages & Technologies: `C++`, `Python`, `Qt/QML`, `MySQL`, `PostgreSQL`, `Docker`, `Nginx` \
-Description: Developing C++ and Python apps with Qt/QML interfaces and Dockerized services
-
-<br/>
-
-For a more detailed account of my experience, education and certifications, find me on [LinkedIn](https://www.linkedin.com/in/hugo-de-lelis-120922356/).
-
 ## Tech Stack
 
 **Languages**<br>
