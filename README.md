@@ -12,18 +12,14 @@
 
 </div>
 
-```ts
-// I design software, model relational databases and own the full
-// lifecycle of applications, from planning to deploy.
-class HugoLelis extends Developer {
-  role              = "Software Developer";
-  focus             = ["Backend", "Architecture", "AI"];
-  studying          = "Information Systems @ UniFOA (2024 - 2027)";
-  teachingAssistant = ["Backend Programming", "Databases", "Data Structures & Algorithms"];
-  exploring         = ["Computer Vision", "Algorithms", "Software Architecture"];
-  values            = ["Testing", "Maintainability", "Software quality"];
-}
-```
+I design software, model relational databases and own the full lifecycle of applications, from planning to deploy.
+
+- **Role:** Software Developer
+- **Focus:** Backend, Architecture, AI
+- **Studying:** Information Systems @ UniFOA (2024 – 2027)
+- **Teaching assistant:** Backend Programming, Databases, Data Structures & Algorithms
+- **Exploring:** Computer Vision, Algorithms, Software Architecture
+- **Values:** Testing, Maintainability, Software quality
 
 ## Experience
 
